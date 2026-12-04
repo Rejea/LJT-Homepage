@@ -13,6 +13,15 @@ I graduated from Shanghai Jiao Tong University (SJTU) in June 2024 with a B.Eng.
 
 I have worked as a research intern at MINIMAX (February 2025 - Present), Tencent WXG (June 2024 - September 2024), and Shanghai AI Lab (June 2023 - December 2023).
 
+### Publications
+
+1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond** (2025) - First author - Arxiv
+2. **On the Perception Bottleneck of VLMs for Chart Understanding** (2025) - First author - Arxiv
+3. **On the Universal Truthfulness Hyperplane Inside LLMs** (2024) - First author - EMNLP 2024
+4. **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation** (2024) - Co-author - ICML 2024
+5. **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models** (2023) - Co-author - NeurIPS 2023
+6. **Composing Parameter-Efficient Modules with Arithmetic Operations** (2023) - Co-author - NeurIPS 2023
+
 ### Contact
 
 Email: jliugi@connect.ust.hk
