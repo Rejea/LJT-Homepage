@@ -4,7 +4,8 @@ collection: publications
 category: conferences
 permalink: /publication/2025-synlogic
 excerpt: 'First author paper on synthesizing verifiable reasoning data for learning logical reasoning.'
-date: 2025
+date: 2025-12-17
+venue: 'Arxiv'
 arxiv: https://arxiv.org/abs/2505.15892
 paperurl: '
 citation: 'Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. (2025). &quot;SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond.&quot;' 
